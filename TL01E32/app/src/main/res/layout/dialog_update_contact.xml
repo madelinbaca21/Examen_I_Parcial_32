@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <ImageView android:id="@+id/ivUpImagen" android:layout_width="100dp" android:layout_height="100dp" android:src="@drawable/ic_person_placeholder" />
+
+        <EditText android:id="@+id/etUpPais" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="País" />
+        <EditText android:id="@+id/etUpNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre" />
+        <EditText android:id="@+id/etUpTelefono" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Teléfono" />
+        <EditText android:id="@+id/etUpNota" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nota" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnUpSave" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Guardar"/>
+            <Button android:id="@+id/btnUpCancel" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Cancelar"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
